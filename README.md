@@ -1,4 +1,4 @@
-## Yome 👋
+## Yome 👋 [![WakaTime](https://img.shields.io/badge/WakaTime-322h%2015min-2E86C1?logo=wakatime&logoColor=white)](https://wakatime.com/@e5c2af62-f8a0-4f5d-9150-d1e729cb7a0b)
 
 Software Engineering Undergraduate at Northwestern Polytechnical University.
 
@@ -30,7 +30,3 @@ Building systems, understanding their limitations, and refining them through imp
 ![Languages](assets/languages.svg)
 
 ![Activity](assets/activity.svg)
-
-### ⏱ WakaTime
-
-[![WakaTime Stats](https://github-stats-extended.vercel.app/api/wakatime?username=e5c2af62-f8a0-4f5d-9150-d1e729cb7a0b&theme=dark_github&langs_count=6)](https://wakatime.com/@e5c2af62-f8a0-4f5d-9150-d1e729cb7a0b)

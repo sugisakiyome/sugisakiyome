@@ -26,7 +26,3 @@ Building systems, understanding their limitations, and refining them through imp
 ![Skills](assets/skills.svg)
 
 ![GitHub overview](assets/overview.svg)
-
-![Languages](assets/languages.svg)
-
-![Activity](assets/activity.svg)

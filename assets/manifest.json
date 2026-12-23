@@ -6,14 +6,10 @@
     "assets/overview.svg",
     "assets/skills.svg"
   ],
-  "generated_at": "2026-12-22T06:11:59.749217Z",
+  "generated_at": "2026-12-23T05:33:38.039534Z",
   "metrics": {
-    "active_days": 11,
+    "active_days": 12,
     "activity_calendar": [
-      {
-        "count": 0,
-        "date": "2025-12-23"
-      },
       {
         "count": 0,
         "date": "2025-12-24"
@@ -1463,20 +1459,24 @@
         "date": "2026-12-20"
       },
       {
-        "count": 54,
+        "count": 60,
         "date": "2026-12-21"
       },
       {
-        "count": 4,
+        "count": 44,
         "date": "2026-12-22"
+      },
+      {
+        "count": 9,
+        "date": "2026-12-23"
       }
     ],
-    "commit_count": 152,
-    "contribution_total": 157,
-    "generated_at": "2026-12-22T06:11:59.749217Z",
-    "issue_count": 18,
+    "commit_count": 159,
+    "contribution_total": 212,
+    "generated_at": "2026-12-23T05:33:38.039534Z",
+    "issue_count": 32,
     "languages": [],
-    "pull_request_count": 35,
+    "pull_request_count": 48,
     "repository_count": 7,
     "schema_version": 1,
     "username": "sugisakiyome"

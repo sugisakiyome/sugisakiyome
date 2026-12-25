@@ -13,7 +13,7 @@ I’m interested in the engineering of intelligent systems, with a particular fo
 
 🛠️ Current Focus
 
-* Memoria — Exploring infrastructure for persistent memory and long-running tasks in AI agents.
+* Yomemo — Exploring infrastructure for persistent memory and long-running tasks in AI agents.
 * Open-source Development — Contributing to agent-related projects and improving practical software systems.
 * Engineering Practice — Translating architectural ideas into functional implementations through iterative development and testing.
 
